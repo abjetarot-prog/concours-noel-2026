@@ -20,14 +20,15 @@ Indiquez votre prénom
 
 1er vote (présélectionné) "palais vierge" en début de repas
 
-Notez les 5 pétillants A, B, C, D, E (note de 1 à 10) égalités acceptées, validez,et suivez les consignes puis envoyez le message VOTE affiché, dans un mail (adresse automatique nous les recevrons)
+Notez les 5 pétillants A, B, C, D, E (note de 1 à 10) égalités acceptées, validez,et suivez les consignes puis envoyez le message VOTE affiché, dans un mail (adresse automatique, nous le recevrons)
 
 **Vos notes ne pourront plus etre modifiees**
 
 
-Second vote : à la fin du repas, suivez la même procédure. le vote 1 n'est plus accessible.
+Second vote : à la fin du repas, (le vote 1 n'est plus accessible) 
+Suivez la même procédure. 
 
-**Les résultats seront communiques après la fin du second vote de l'ensemble des participants.**
+**Les résultats seront communiques après la fin du second vote validé par l'ensemble des participants.**
 
 Merci à tous ! 🎁
 
