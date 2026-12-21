@@ -22,7 +22,7 @@ Indiquez votre prénom
 
 Notez les 5 pétillants A, B, C, D, E (note de 1 à 10) égalités acceptées, validez,et suivez les consignes puis envoyez le message VOTE affiché, dans un mail (adresse automatique nous les recevrons)
 
-**Vos notes ne pourront plus être modifiées**
+**Vos notes ne pourront plus etre modifiees**
 
 
 Second vote : à la fin du repas, suivez la même procédure. le vote 1 n'est plus accessible.
