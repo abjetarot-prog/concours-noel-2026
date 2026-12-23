@@ -2,7 +2,7 @@
 
 🎄 Concours Noël 2026 - Les Pétillants 🎄
 
-👉 Merci de participer à notre nouveau concours qui portera sur la dégustation à l'aveugle de 5 vins pétillants que nous avons selectionnes pour vous.
+👉 Merci de participer à notre nouveau concours qui portera sur la dégustation à l'aveugle de 5 vins pétillants que nous avons selectionnés pour vous.
 
 Nous vous proposerons alors de réaliser 2 votes sur les mêmes produits. 
 Le premier vote aura lieu en debut de soirée (palais vierge)
