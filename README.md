@@ -6,7 +6,7 @@
 
 Nous vous proposerons alors de réaliser 2 votes sur les mêmes produits. 
 Le premier vote aura lieu en debut de soirée (palais vierge)
-Le second se déroulera apres le repas, pour révéler les émotions que les produits suscitent.
+Le second se déroulera après le repas, pour révéler les émotions que les produits suscitent.
 
 Vous allez ouvrir l'application de vote quand le lien vous sera communiqué au début du concours
 
