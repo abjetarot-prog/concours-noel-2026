@@ -17,7 +17,7 @@ les votes sont individuels, mais les candidats pourront travailler en équipe s'
 Après avoir ouvert le programme :
 Si vous voyez un bouton indiquant que vous avez fait des tests , il faut les effacer avant de continuer. Si le bouton n'apparaît pas, tout va bien, vous pouvez voter
 
-Indiquez vôtre prénom
+Indiquez le prénom
 
 1er vote (présélectionné) "palais vierge" en début de repas
 
